@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-02.md",
-  "url": "https://github.com/yunfan668/wjm/blob/d36227342e385f50d04650cdc5d155a1aea35ca4/reports/ai-daily/2026-12-02.md",
-  "commit": "d36227342e385f50d04650cdc5d155a1aea35ca4",
-  "coverage_note": "检索 12 月 1 日 06:00 至 12 月 2 日 06:00（新加坡时间）；与上一期相接，补录已标注，Codex 重置仍为预告。"
+  "path": "reports/ai-daily/2026-12-03.md",
+  "url": "https://github.com/yunfan668/wjm/blob/57329781abdcefd36c4de635aa631641f0f57239/reports/ai-daily/2026-12-03.md",
+  "commit": "57329781abdcefd36c4de635aa631641f0f57239",
+  "coverage_note": "检索 12 月 2 日 06:00 至 12 月 3 日 06:00（新加坡时间）；首轮 Codex 重置确认完成，第二轮仍为预告；补录已单列。"
 }
