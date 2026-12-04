@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-04.md",
-  "url": "https://github.com/yunfan668/wjm/blob/899ea990510d5866a701a595e8f555a7fe8fc252/reports/ai-daily/2026-12-04.md",
-  "commit": "899ea990510d5866a701a595e8f555a7fe8fc252",
-  "coverage_note": "检索 12 月 3 日 06:00 至 12 月 4 日 06:00（新加坡时间）；Tibo 确认第二轮 Codex 重置，未见新预告；日期边界补录已标明。"
+  "path": "reports/ai-daily/2026-12-05.md",
+  "url": "https://github.com/yunfan668/wjm/blob/6678118af49e9a1069dc04ae3b4e5f5c4a171a2a/reports/ai-daily/2026-12-05.md",
+  "commit": "6678118af49e9a1069dc04ae3b4e5f5c4a171a2a",
+  "coverage_note": "检索 12 月 4 日 06:00 至 12 月 5 日 06:00（新加坡时间）；未见新 Codex 重置或预告，边界补录已标明。"
 }
