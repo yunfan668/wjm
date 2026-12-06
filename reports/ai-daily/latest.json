@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-06.md",
-  "url": "https://github.com/yunfan668/wjm/blob/aa84a757cabc6840e0ce6a8457e66f608e2a5178/reports/ai-daily/2026-12-06.md",
-  "commit": "aa84a757cabc6840e0ce6a8457e66f608e2a5178",
-  "coverage_note": "检索 12 月 5 日 06:00 至 12 月 6 日 06:00（新加坡时间）；未见新 Codex 重置或预告，较早补录另标。"
+  "path": "reports/ai-daily/2026-12-07.md",
+  "url": "https://github.com/yunfan668/wjm/blob/b9fd46993e11055a4173d2ab534615c906c5f688/reports/ai-daily/2026-12-07.md",
+  "commit": "b9fd46993e11055a4173d2ab534615c906c5f688",
+  "coverage_note": "检索 12 月 6 日 06:00 至 12 月 7 日 06:00（新加坡时间）；Antigravity 宣布重置 Gemini 额度，未见新 Codex 重置或预告。"
 }
