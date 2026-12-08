@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-08.md",
-  "url": "https://github.com/yunfan668/wjm/blob/f71c178a2b1b206487742a2668b4103027d14f6e/reports/ai-daily/2026-12-08.md",
-  "commit": "f71c178a2b1b206487742a2668b4103027d14f6e",
-  "coverage_note": "检索 12 月 7 日 06:00 至 12 月 8 日 06:00（新加坡时间）；四家厂商联署推动 Agent 上下文互通，未查到新的 Codex 重置或明确预告。"
+  "path": "reports/ai-daily/2026-12-09.md",
+  "url": "https://github.com/yunfan668/wjm/blob/94cfa30e48cdd80015461be8f23bbbfad18c620f/reports/ai-daily/2026-12-09.md",
+  "commit": "94cfa30e48cdd80015461be8f23bbbfad18c620f",
+  "coverage_note": "检索 12 月 8 日 06:00 至 12 月 9 日 06:00（新加坡时间）；Claude 更新密码分析政策，补录 Codex Capture，未查到新的 Codex 额度重置或明确预告。"
 }
