@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-09.md",
-  "url": "https://github.com/yunfan668/wjm/blob/94cfa30e48cdd80015461be8f23bbbfad18c620f/reports/ai-daily/2026-12-09.md",
-  "commit": "94cfa30e48cdd80015461be8f23bbbfad18c620f",
-  "coverage_note": "检索 12 月 8 日 06:00 至 12 月 9 日 06:00（新加坡时间）；Claude 更新密码分析政策，补录 Codex Capture，未查到新的 Codex 额度重置或明确预告。"
+  "path": "reports/ai-daily/2026-12-10.md",
+  "url": "https://github.com/yunfan668/wjm/blob/a3ced8f5f55595295c7fec3c0e71fd3213fe55dc/reports/ai-daily/2026-12-10.md",
+  "commit": "a3ced8f5f55595295c7fec3c0e71fd3213fe55dc",
+  "coverage_note": "检索 12 月 9 日 06:00 至 12 月 10 日 06:00（新加坡时间）；Codex CLI 0.175.0 发布，Dotmail 开始推出，未查到新额度重置或明确预告。"
 }
