@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-10.md",
-  "url": "https://github.com/yunfan668/wjm/blob/a3ced8f5f55595295c7fec3c0e71fd3213fe55dc/reports/ai-daily/2026-12-10.md",
-  "commit": "a3ced8f5f55595295c7fec3c0e71fd3213fe55dc",
-  "coverage_note": "检索 12 月 9 日 06:00 至 12 月 10 日 06:00（新加坡时间）；Codex CLI 0.175.0 发布，Dotmail 开始推出，未查到新额度重置或明确预告。"
+  "path": "reports/ai-daily/2026-12-11.md",
+  "url": "https://github.com/yunfan668/wjm/blob/4be6caad200fcacc5ce7860a671af32ca9a5cfd0/reports/ai-daily/2026-12-11.md",
+  "commit": "4be6caad200fcacc5ce7860a671af32ca9a5cfd0",
+  "coverage_note": "检索 12 月 10 日 06:00 至 12 月 11 日 06:00（新加坡时间）；Codex CLI 0.176.0 发布，Claude Duet 扩大开放，未查到新 Codex 额度重置或明确预告。"
 }
