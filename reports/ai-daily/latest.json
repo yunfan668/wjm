@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-12.md",
-  "url": "https://github.com/yunfan668/wjm/blob/8c300580368ffcf8b4f55684a4099b0817336665/reports/ai-daily/2026-12-12.md",
-  "commit": "8c300580368ffcf8b4f55684a4099b0817336665",
-  "coverage_note": "检索 12 月 11 日 06:00 至 12 月 12 日 06:00（新加坡时间）；GPT‑6.3 Astra 正式发布，Tibo 预告 Codex 额度重置最迟 12 月 12 日 12:00，截稿未确认完成。"
+  "path": "reports/ai-daily/2026-12-13.md",
+  "url": "https://github.com/yunfan668/wjm/blob/aba6f160a2e73df5740be083ff108709e3ded3b6/reports/ai-daily/2026-12-13.md",
+  "commit": "aba6f160a2e73df5740be083ff108709e3ded3b6",
+  "coverage_note": "检索 12 月 12 日 06:00 至 12 月 13 日 06:00（新加坡时间）；Tibo 确认 Codex 重置完成，CLI 0.177.3 默认 GPT‑6.3 Astra。"
 }
