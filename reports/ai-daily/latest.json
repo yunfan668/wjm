@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-13.md",
-  "url": "https://github.com/yunfan668/wjm/blob/aba6f160a2e73df5740be083ff108709e3ded3b6/reports/ai-daily/2026-12-13.md",
-  "commit": "aba6f160a2e73df5740be083ff108709e3ded3b6",
-  "coverage_note": "检索 12 月 12 日 06:00 至 12 月 13 日 06:00（新加坡时间）；Tibo 确认 Codex 重置完成，CLI 0.177.3 默认 GPT‑6.3 Astra。"
+  "path": "reports/ai-daily/2026-12-14.md",
+  "url": "https://github.com/yunfan668/wjm/blob/1a3c85ec271b461e68aae939f5641fc983218aa1/reports/ai-daily/2026-12-14.md",
+  "commit": "1a3c85ec271b461e68aae939f5641fc983218aa1",
+  "coverage_note": "检索 12 月 13 日 06:00 至 12 月 14 日 06:00（新加坡时间）；Astra 的 3 倍指周额度，Plus 5 小时额度不变；未见新重置，补登 OpenAI 12 篇数学稿件。"
 }
