@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-15.md",
-  "url": "https://github.com/yunfan668/wjm/blob/541d779fb3fe85da6f71e6a0311ef4fe20f1b1ab/reports/ai-daily/2026-12-15.md",
-  "commit": "541d779fb3fe85da6f71e6a0311ef4fe20f1b1ab",
-  "coverage_note": "检索 12 月 14 日 06:00 至 12 月 15 日 06:00（新加坡时间）；OpenAI 发布 Skydive，未见新 Codex 重置；Gemini 个人 Agent、DeepSeek Flash 1214 上线。"
+  "path": "reports/ai-daily/2026-12-16.md",
+  "url": "https://github.com/yunfan668/wjm/blob/46a599fb7d73c4d17a2c836b0c0e9246c3bbcd3c/reports/ai-daily/2026-12-16.md",
+  "commit": "46a599fb7d73c4d17a2c836b0c0e9246c3bbcd3c",
+  "coverage_note": "检索 12 月 15 日 06:00 至 12 月 16 日 06:00（新加坡时间）；未见新 Codex 重置；Chat／Work 合并扩推、插件分析升级、Plus 开放 Dotmail。"
 }
