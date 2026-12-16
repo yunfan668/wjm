@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-16.md",
-  "url": "https://github.com/yunfan668/wjm/blob/46a599fb7d73c4d17a2c836b0c0e9246c3bbcd3c/reports/ai-daily/2026-12-16.md",
-  "commit": "46a599fb7d73c4d17a2c836b0c0e9246c3bbcd3c",
-  "coverage_note": "检索 12 月 15 日 06:00 至 12 月 16 日 06:00（新加坡时间）；未见新 Codex 重置；Chat／Work 合并扩推、插件分析升级、Plus 开放 Dotmail。"
+  "path": "reports/ai-daily/2026-12-17.md",
+  "url": "https://github.com/yunfan668/wjm/blob/13427aaf5e15ad3ec0948c9920515f8ec9e4ae1f/reports/ai-daily/2026-12-17.md",
+  "commit": "13427aaf5e15ad3ec0948c9920515f8ec9e4ae1f",
+  "coverage_note": "检索 12 月 16 日 06:00 至 12 月 17 日 06:00（新加坡时间）；未核实新 Codex 重置；CLI 0.178.0 正式发布，Google 推出 Gemini Live 1 和 Duplex 1。"
 }
