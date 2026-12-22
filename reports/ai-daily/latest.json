@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-22.md",
-  "url": "https://github.com/yunfan668/wjm/blob/26f13bb0acf6445f58a494ef8dfe46f64ec29bfe/reports/ai-daily/2026-12-22.md",
-  "commit": "26f13bb0acf6445f58a494ef8dfe46f64ec29bfe",
-  "coverage_note": "检索 12 月 21 日 06:00 至 12 月 22 日 06:00（新加坡时间）；GPT-Ada 邀请预览，未核实新 Codex 重置或预告。"
+  "path": "reports/ai-daily/2026-12-23.md",
+  "url": "https://github.com/yunfan668/wjm/blob/5455c3759bd71d4a827a287bb805b8559f912f5b/reports/ai-daily/2026-12-23.md",
+  "commit": "5455c3759bd71d4a827a287bb805b8559f912f5b",
+  "coverage_note": "检索 12 月 22 日 06:00 至 12 月 23 日 06:00（新加坡时间）；Claude 5.6 与 Kimi K3.2 Flash 发布，未核实新的 Codex 重置。"
 }
