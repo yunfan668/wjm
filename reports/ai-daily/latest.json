@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-25.md",
-  "url": "https://github.com/yunfan668/wjm/blob/5ce428c3d1370af4f8ae0964aff3b3ded1064192/reports/ai-daily/2026-12-25.md",
-  "commit": "5ce428c3d1370af4f8ae0964aff3b3ded1064192",
-  "coverage_note": "检索 12 月 24 日 06:00 至 12 月 25 日 06:00（新加坡时间）；OpenAI 更新声音生成，未核实新的 Codex 重置。"
+  "path": "reports/ai-daily/2026-12-26.md",
+  "url": "https://github.com/yunfan668/wjm/blob/28036c2ab351b5986f93eb3cb9ebc06045b596c7/reports/ai-daily/2026-12-26.md",
+  "commit": "28036c2ab351b5986f93eb3cb9ebc06045b596c7",
+  "coverage_note": "12 月 25 日 06:00 至 12 月 26 日 06:00（新加坡时间）；Tibo 预告 Codex 重置，目标 05:00 已过，截至 06:00 未核实落地。"
 }
