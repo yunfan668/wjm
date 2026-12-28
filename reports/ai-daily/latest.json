@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-28.md",
-  "url": "https://github.com/yunfan668/wjm/blob/b15bfcf6ba5da65c9eb2f151af5432d507f5f50b/reports/ai-daily/2026-12-28.md",
-  "commit": "b15bfcf6ba5da65c9eb2f151af5432d507f5f50b",
-  "coverage_note": "12 月 27 日 06:00 至 12 月 28 日 06:00（新加坡时间）；第二轮延迟的 Plus 重置已确认，第三轮目标 08:00 前，截稿时待确认。"
+  "path": "reports/ai-daily/2026-12-29.md",
+  "url": "https://github.com/yunfan668/wjm/blob/b0f51735c59cfbf4cab5136760c382c3486fee00/reports/ai-daily/2026-12-29.md",
+  "commit": "b0f51735c59cfbf4cab5136760c382c3486fee00",
+  "coverage_note": "12 月 28 日 06:00 至 12 月 29 日 06:00（新加坡时间）；第三轮重置有启动信号，未核实全量完成或第四轮预告；Codex Cloud 新增 iPhone／iPad 浏览器预览。"
 }
