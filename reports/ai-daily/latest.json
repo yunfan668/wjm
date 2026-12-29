@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-29.md",
-  "url": "https://github.com/yunfan668/wjm/blob/b0f51735c59cfbf4cab5136760c382c3486fee00/reports/ai-daily/2026-12-29.md",
-  "commit": "b0f51735c59cfbf4cab5136760c382c3486fee00",
-  "coverage_note": "12 月 28 日 06:00 至 12 月 29 日 06:00（新加坡时间）；第三轮重置有启动信号，未核实全量完成或第四轮预告；Codex Cloud 新增 iPhone／iPad 浏览器预览。"
+  "path": "reports/ai-daily/2026-12-30.md",
+  "url": "https://github.com/yunfan668/wjm/blob/e9f5bd92020a5dd2bcaf502b9378abec23499025/reports/ai-daily/2026-12-30.md",
+  "commit": "e9f5bd92020a5dd2bcaf502b9378abec23499025",
+  "coverage_note": "12 月 29 日 06:00 至 12 月 30 日 06:00（新加坡时间）；12 月 30 日新重置预告无具体时刻，尚未确认落地；Google 披露 Gemini 代码外泄，Anthropic 停止设备反欺诈测试。"
 }
