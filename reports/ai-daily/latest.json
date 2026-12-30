@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2026-12-30.md",
-  "url": "https://github.com/yunfan668/wjm/blob/e9f5bd92020a5dd2bcaf502b9378abec23499025/reports/ai-daily/2026-12-30.md",
-  "commit": "e9f5bd92020a5dd2bcaf502b9378abec23499025",
-  "coverage_note": "12 月 29 日 06:00 至 12 月 30 日 06:00（新加坡时间）；12 月 30 日新重置预告无具体时刻，尚未确认落地；Google 披露 Gemini 代码外泄，Anthropic 停止设备反欺诈测试。"
+  "path": "reports/ai-daily/2026-12-31.md",
+  "url": "https://github.com/yunfan668/wjm/blob/e80f204d5f39b07101b8cca22baf7746afe3df12/reports/ai-daily/2026-12-31.md",
+  "commit": "e80f204d5f39b07101b8cca22baf7746afe3df12",
+  "coverage_note": "12 月 30 日 06:00 至 12 月 31 日 06:00（新加坡时间）；Codex 第五轮重置开始推送，未确认全量到账，近期暂无新预告；Qwen 图像/语音、MiniCPM-o 5.5 与 BSD 核验补录。"
 }
