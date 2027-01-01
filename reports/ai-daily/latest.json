@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "repository": "yunfan668/wjm",
-  "path": "reports/ai-daily/2027-01-01.md",
-  "url": "https://github.com/yunfan668/wjm/blob/f466f45716363a0f0cb56542ec23dc5ced76bbf8/reports/ai-daily/2027-01-01.md",
-  "commit": "f466f45716363a0f0cb56542ec23dc5ced76bbf8",
-  "coverage_note": "12 月 31 日 06:00 至 1 月 1 日 06:00（新加坡时间）；Tibo 预告美西 12 月 31 日额外重置，暂未确认落地；Codex Desktop Git diff 采集错误、Grok 5 有限 Beta、Anthropic 安全声明。"
+  "path": "reports/ai-daily/2027-01-02.md",
+  "url": "https://github.com/yunfan668/wjm/blob/cfc75d5899ead3e63ce6cff3bdccfef266e127f6/reports/ai-daily/2027-01-02.md",
+  "commit": "cfc75d5899ead3e63ce6cff3bdccfef266e127f6",
+  "coverage_note": "1 月 1 日 06:00 至 1 月 2 日 06:00（新加坡时间）；Tibo 已宣布元旦重置，个人到账未核；OpenAI 新数学手稿及 MIT family 389 的 88 项检查、Git diff 删除预计五天、Claude Sift 隐私、Grok 5/River 及中美 AI 政策。"
 }
